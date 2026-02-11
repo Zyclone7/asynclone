@@ -242,12 +242,12 @@ export default function EnhancedHero({
           {[
             {
               icon: Linkedin,
-              href: "https://linkedin.com/in/giancarlopilla",
+              href: "https://www.linkedin.com/in/gian-carlo-pilla-83562922a",
               label: "LinkedIn",
             },
             {
               icon: Github,
-              href: "https://github.com/giancarlopilla",
+              href: "https://github.com/Zyclone7",
               label: "GitHub",
             },
             { icon: Twitter, href: "#", label: "Twitter" },
